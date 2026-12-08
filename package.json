@@ -7,10 +7,15 @@
   "type": "module",
   "main": "worker.js",
   "scripts": {
-    "start": "node worker.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "wrangler dev",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test"
   },
   "dependencies": {
     "hono": "^5.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.1"
   }
 }
