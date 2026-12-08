@@ -8,7 +8,7 @@ app.get('/', (c) => {
 
 app.get('/calculate', (c) => {
   return c.json({
-    result: 123 + 456
+    result: 123 + 4567
   });
 });
 
